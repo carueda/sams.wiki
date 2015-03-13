@@ -1,6 +1,6 @@
 > wiki page copied from previous google code hosting
 >
-> code migrated from an image of the original CSV repo
+> code migrated from an image of the original CVS repo
 
 
 ***

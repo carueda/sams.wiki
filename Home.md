@@ -1,3 +1,10 @@
+> wiki page copied from previous google code hosting
+>
+> code migrated from an image of the original CSV repo
+
+
+***
+
 The Spectral Analysis and Management System (SAMS) is a Java application to manage field spectra databases and analyses. Features include: import/export options in various formats, signature groupings, metadata management, common operations on single or multiple signatures, richer set of plotting capabilities, and a simple data structure for easy integration with other applications.
 
 
